@@ -1,42 +1,89 @@
-# .
+# Mateus Mattos — Portfolio
 
-This template should help get you started developing with Vue 3 in Vite.
+My personal portfolio, presenting my professional experience, selected software projects and technical background, with a focus on backend development, system integration and full-stack applications.
 
-## Recommended IDE Setup
+**[Visit the live website](https://portfolio-orcin-theta-11.vercel.app/)**
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## About the project
 
-## Recommended Browser Setup
+The website takes inspiration from technical documentation and software wikis. I wanted a simple, readable interface that communicates effectively with both technical and non-technical audiences, without relying on elaborate animations or UI libraries.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+The project also gave me an opportunity to revisit Vue and put my knowledge of Sass, responsive layouts and component-based development into practice.
 
-## Type Support for `.vue` Imports in TS
+## Features
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- About, Projects, Experience, Skills and Contact sections.
+- English and Brazilian Portuguese language switching.
+- Responsive desktop layout with a sticky sidebar and mobile navigation drawer.
+- Active section highlighting and anchor-based navigation.
+- Keyboard navigation, focus indicators and reduced-motion support.
 
-## Customize configuration
+## Technologies
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- Vue 3 — Composition API
+- TypeScript
+- Vite
+- SCSS — shared design tokens, responsive mixins and component styles
+- Vercel — deployment
 
-## Project Setup
+## Selected projects
 
-```sh
-npm install
+| Project | Description |
+| --- | --- |
+| [Integration Platform](https://github.com/MMattoss/integration-platform) | Configurable workflow orchestration and third-party system integration. Currently in development. |
+| [GestãoClick Integration](https://github.com/MMattoss/erp-google-sheets-integration) | Historical freelance project for synchronizing ERP data with Google Sheets and MongoDB. |
+| [Furniro](https://github.com/MMattoss/furniro-website) | Furniture storefront developed during the Compass UOL scholarship program. [Live demo](https://furniro-website-gold.vercel.app/). |
+| [Project Manager](https://github.com/MVISHNU-BR/TI-REX-Desafio-02) | Collaborative scholarship project featuring authentication, Kanban cards and a responsive grid. |
+
+## Project structure
+
+```text
+src/
+├── assets/
+│   └── scss/          # Global styles, variables, mixins and layout
+├── components/
+│   ├── Navbar.vue
+│   ├── Sidebar.vue
+│   └── sections/     # Individual portfolio sections
+├── composables/
+│   └── useLanguage.ts
+├── locales/
+│   ├── en.json
+│   └── pt-BR.json
+├── App.vue
+└── main.ts
 ```
 
-### Compile and Hot-Reload for Development
+The language preference is shared through a Vue composable using reactive state and computed messages. Mobile navigation state is managed in the parent component. The application does not require an external state management library, a router, a backend or environment variables.
 
-```sh
+## Local development
+
+Node.js 22.18.0 or later in the 22.x series, or Node.js 24.12.0 or later, is required by the project's declared engine range. Node.js 24 LTS is recommended.
+
+```bash
+git clone https://github.com/MMattoss/portfolio.git
+cd portfolio
+npm ci
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+Open the local URL printed by Vite.
 
-```sh
+### Production build
+
+```bash
 npm run build
+npm run preview
 ```
+
+The build includes TypeScript checking and generates static assets in `dist/`.
+
+## Deployment
+
+The portfolio is hosted on Vercel using the Vite framework preset, with `npm run build` as the build command and `dist` as the output directory.
+
+## Contact
+
+- [LinkedIn](https://linkedin.com/in/mateusmattosbarreto)
+- [GitHub](https://github.com/MMattoss)
+- [Email](mailto:mateus.mattoss@outlook.com)
