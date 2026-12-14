@@ -18,7 +18,7 @@ const about = computed(() => messages.value.about);
 
 		<article class="about__project">
 			<h2 class="about__project__title">{{ about.currentWork.title }}</h2>
-			<a class="about__project__link" href="https://github.com/MMattoss/integration-platform" target="_blank">
+			<a class="about__project__link" href="https://github.com/MMattoss/integration-platform" target="_blank" rel="noopener noreferrer">
 				{{ about.currentWork.linkLabel }}
 			</a>
 			<p class="about__project-description">{{ about.currentWork.description }}</p>
