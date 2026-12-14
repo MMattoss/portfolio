@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onMounted, onUnmounted, ref, watch } from 'vue';
+import { nextTick, onMounted, onUnmounted, ref, watch } from 'vue';
 import Navbar from './components/Navbar.vue';
 import About from './components/sections/About.vue';
 import Contact from './components/sections/Contact.vue';
@@ -11,11 +11,11 @@ import { useLanguage } from './composables/useLanguage';
 
 const isMenuOpen = ref(false);
 const isMobile = ref(false);
-const { language } = useLanguage();
+const { language, messages } = useLanguage();
 const activeSection = ref('about');
 let mediaQuery: MediaQueryList;
-let observer: IntersectionObserver | undefined;
-const visible = new Set<string>();
+let scrollFrame = 0;
+let previousOverflow: string | undefined;
 const sectionIds = ['about', 'projects', 'experience', 'skills', 'contact'];
 
 function syncViewport() {
@@ -26,7 +26,26 @@ function syncViewport() {
 function closeMenu(restoreFocus = false) {
 	if (!isMenuOpen.value) return;
 	isMenuOpen.value = false;
-	if (restoreFocus) document.getElementById('menu-toggle')?.focus();
+	if (restoreFocus) document.getElementById('menu-toggle')?.focus({ preventScroll: true });
+}
+
+function updateActiveSection() {
+	const threshold = (document.querySelector('.navbar')?.getBoundingClientRect().bottom ?? 0) + 32;
+	let current = 'about';
+	for (const id of sectionIds) {
+		const section = document.getElementById(id);
+		if (section && section.getBoundingClientRect().top <= threshold) current = id;
+	}
+	if (window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) current = 'contact';
+	activeSection.value = current;
+}
+
+function scheduleActiveSection() {
+	if (scrollFrame) return;
+	scrollFrame = requestAnimationFrame(() => {
+		scrollFrame = 0;
+		updateActiveSection();
+	});
 }
 
 function onKeydown(event: KeyboardEvent) {
@@ -35,31 +54,38 @@ function onKeydown(event: KeyboardEvent) {
 
 watch(language, value => {
 	document.documentElement.lang = value === 'pt' ? 'pt-BR' : 'en';
+	void nextTick(scheduleActiveSection);
 }, { immediate: true });
+
+watch(() => isMobile.value && isMenuOpen.value, open => {
+	if (open) {
+		previousOverflow = document.body.style.overflow;
+		document.body.style.overflow = 'hidden';
+	} else if (previousOverflow !== undefined) {
+		document.body.style.overflow = previousOverflow;
+		previousOverflow = undefined;
+	}
+}, { flush: 'sync' });
 
 onMounted(() => {
 	mediaQuery = window.matchMedia('(max-width: 56.25em)');
 	syncViewport();
 	mediaQuery.addEventListener('change', syncViewport);
 	window.addEventListener('keydown', onKeydown);
-	observer = new IntersectionObserver(entries => {
-		for (const entry of entries) {
-			if (entry.isIntersecting) visible.add(entry.target.id);
-			else visible.delete(entry.target.id);
-		}
-		const first = sectionIds.find(id => visible.has(id));
-		if (first) activeSection.value = first;
-	}, { rootMargin: '-18% 0px -45% 0px' });
-	for (const id of sectionIds) {
-		const section = document.getElementById(id);
-		if (section) observer.observe(section);
-	}
+	window.addEventListener('scroll', scheduleActiveSection, { passive: true });
+	window.addEventListener('resize', scheduleActiveSection);
+	window.addEventListener('hashchange', scheduleActiveSection);
+	updateActiveSection();
 });
 
 onUnmounted(() => {
 	mediaQuery?.removeEventListener('change', syncViewport);
 	window.removeEventListener('keydown', onKeydown);
-	observer?.disconnect();
+	window.removeEventListener('scroll', scheduleActiveSection);
+	window.removeEventListener('resize', scheduleActiveSection);
+	window.removeEventListener('hashchange', scheduleActiveSection);
+	cancelAnimationFrame(scrollFrame);
+	if (previousOverflow !== undefined) document.body.style.overflow = previousOverflow;
 });
 </script>
 
@@ -73,7 +99,7 @@ onUnmounted(() => {
 			<Skills />
 			<Contact />
 		</main>
-		<button v-if="isMobile && isMenuOpen" class="menu-backdrop" aria-label="Close menu" tabindex="-1" @click="closeMenu(true)"></button>
+		<button v-if="isMobile && isMenuOpen" class="menu-backdrop" :aria-label="messages.header.close" tabindex="-1" @click="closeMenu(true)"></button>
 		<Sidebar :open="isMenuOpen" :mobile="isMobile" :active-section="activeSection" @navigate="closeMenu(true)" />
 	</div>
 </template>
