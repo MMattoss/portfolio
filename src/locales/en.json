@@ -1,0 +1,218 @@
+{
+  "header": {
+    "name": "Mateus Mattos",
+    "monogram": "MM",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "navigation": {
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "language": {
+    "en": "EN",
+    "pt": "PT",
+    "selector": "EN / PT"
+  },
+  "about": {
+    "title": "About",
+    "paragraphs": [
+      "I'm a software developer based in Brazil, working across backend development, system integration and full-stack applications.",
+      "My professional experience includes hospital ERP integrations, public safety software and frontend development. I enjoy understanding how systems work together and turning business requirements into reliable software.",
+      "Currently, I'm building an integration platform to explore workflow orchestration, asynchronous processing and software architecture in more depth."
+    ],
+    "currentWork": {
+      "title": "Current work",
+      "projectId": "integration-platform",
+      "linkLabel": "Integration Platform — in development",
+      "description": "A configurable backend for connecting third-party systems and executing workflows."
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Selected work, from early freelance projects to ongoing engineering experiments.",
+    "items": [
+      {
+        "id": "integration-platform",
+        "number": "01",
+        "title": "Integration Platform",
+        "context": "Personal project · In development",
+        "description": "Configurable workflow orchestration, asynchronous execution and third-party system integration.",
+        "technologies": ["NestJS", "TypeScript", "PostgreSQL", "Redis"],
+        "links": [
+          {
+            "id": "source-code",
+            "label": "Source code",
+            "url": "https://github.com/MMattoss/integration-platform"
+          }
+        ]
+      },
+      {
+        "id": "gestaoclick-integration",
+        "number": "02",
+        "title": "GestãoClick Integration",
+        "context": "Freelance · 2023 · Historical",
+        "description": "Automated ERP synchronization with Google Sheets and MongoDB.",
+        "technologies": ["Node.js", "MongoDB", "REST APIs"],
+        "links": [
+          {
+            "id": "source-code",
+            "label": "Source code",
+            "url": "https://github.com/MMattoss/erp-google-sheets-integration"
+          }
+        ]
+      },
+      {
+        "id": "furniro",
+        "number": "03",
+        "title": "Furniro",
+        "context": "Compass UOL · Frontend project",
+        "description": "Furniture storefront with product catalog, cart and protected checkout.",
+        "technologies": ["React", "TypeScript", "Redux"],
+        "links": [
+          {
+            "id": "live-demo",
+            "label": "Live demo",
+            "url": "https://furniro-website-gold.vercel.app/"
+          },
+          {
+            "id": "source-code",
+            "label": "Source code",
+            "url": "https://github.com/MMattoss/furniro-website"
+          }
+        ]
+      },
+      {
+        "id": "project-manager",
+        "number": "04",
+        "title": "Project Manager",
+        "context": "Compass UOL · Group project",
+        "description": "Project management interface with authentication, Kanban and responsive grid.",
+        "technologies": ["React", "TypeScript", "Tailwind CSS"],
+        "links": [
+          {
+            "id": "source-code",
+            "label": "Source code",
+            "url": "https://github.com/MVISHNU-BR/TI-REX-Desafio-02"
+          }
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "intro": "Professional experience across integration, backend and frontend development.",
+    "items": [
+      {
+        "id": "mv",
+        "role": "Integration Developer",
+        "company": "MV",
+        "period": "Oct 2025 — May 2026",
+        "description": "Hospital ERP integrations, electronic invoicing, Oracle PL/SQL and technical support for production integrations."
+      },
+      {
+        "id": "radium",
+        "role": "Full Stack Developer II",
+        "company": "Radium Tecnologia",
+        "period": "Jun 2025 — Sep 2025",
+        "description": "Public safety software, using NestJS, Vue and PostgreSQL for applications involving digital evidence and real-time communication."
+      },
+      {
+        "id": "compass-uol",
+        "role": "Frontend Developer",
+        "company": "Compass UOL",
+        "period": "Nov 2024 — Apr 2025",
+        "description": "Scholarship program focused on React, TypeScript, reusable interfaces and collaborative development."
+      },
+      {
+        "id": "freelance",
+        "role": "Freelance Developer",
+        "company": null,
+        "period": "2023",
+        "description": "ERP data synchronization with Google Sheets and development of a commercial website."
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "intro": "Tools and technologies I have worked with, organized by engineering domain.",
+    "categories": [
+      {
+        "id": "backend",
+        "title": "Backend & languages",
+        "technologies": [
+          "TypeScript",
+          "JavaScript",
+          "Node.js",
+          "NestJS",
+          "Express",
+          "Java"
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Data & persistence",
+        "technologies": [
+          "PostgreSQL",
+          "Oracle SQL & PL/SQL",
+          "MongoDB",
+          "TypeORM"
+        ]
+      },
+      {
+        "id": "integration",
+        "title": "System integration",
+        "technologies": ["REST APIs", "SOAP", "XML", "XSLT", "Redis", "BullMQ"]
+      },
+      {
+        "id": "frontend",
+        "title": "Frontend",
+        "technologies": [
+          "React",
+          "Vue",
+          "HTML",
+          "CSS",
+          "Tailwind CSS",
+          "Redux",
+          "Pinia"
+        ]
+      },
+      {
+        "id": "tools",
+        "title": "Tools & infrastructure",
+        "technologies": ["Git", "GitHub", "Linux", "AWS", "Tomcat"]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "I'm happy to connect about software development, system integration and professional opportunities.",
+    "links": [
+      {
+        "id": "email",
+        "title": "Email",
+        "label": "mateus.mattoss@outlook.com",
+        "href": "mailto:mateus.mattoss@outlook.com"
+      },
+      {
+        "id": "github",
+        "title": "GitHub",
+        "label": "github.com/MMattoss",
+        "href": "https://github.com/MMattoss"
+      },
+      {
+        "id": "linkedin",
+        "title": "LinkedIn",
+        "label": "linkedin.com/in/mateusmattosbarreto",
+        "href": "https://linkedin.com/in/mateusmattosbarreto"
+      }
+    ],
+    "resume": {
+      "title": "Résumé",
+      "description": "A summary of my professional experience and technical background."
+    }
+  }
+}

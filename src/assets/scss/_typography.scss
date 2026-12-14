@@ -1,0 +1,25 @@
+@use "./variables" as *;
+
+body {
+  font-family: "Cutive-Mono", monospace;
+  font-size: 1.6rem;
+}
+
+p {
+  color: $color-text;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+h1 {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.section-title {
+  font-size: 4rem;
+  color: $color-accent;
+  text-decoration: underline;
+  font-weight: 500;
+  margin-bottom: 3rem;
+}

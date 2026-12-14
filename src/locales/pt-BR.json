@@ -1,0 +1,243 @@
+{
+	"header": {
+		"name": "Mateus Mattos",
+		"monogram": "MM",
+		"menu": "Menu",
+		"close": "Fechar"
+	},
+	"navigation": {
+		"about": "Sobre",
+		"projects": "Projetos",
+		"experience": "Experiência",
+		"skills": "Habilidades",
+		"contact": "Contato"
+	},
+	"language": {
+		"en": "EN",
+		"pt": "PT",
+		"selector": "EN / PT"
+	},
+	"about": {
+		"title": "Sobre",
+		"paragraphs": [
+			"Sou desenvolvedor de software no Brasil, com atuação em desenvolvimento backend, integração de sistemas e aplicações full stack.",
+			"Minha experiência profissional inclui integrações de ERP hospitalar, software de segurança pública e desenvolvimento frontend. Gosto de entender como os sistemas se comunicam e de transformar requisitos de negócio em software confiável.",
+			"Atualmente, estou desenvolvendo uma plataforma de integração para aprofundar meus conhecimentos em orquestração de fluxos de trabalho, processamento assíncrono e arquitetura de software."
+		],
+		"currentWork": {
+			"title": "Projeto atual",
+			"projectId": "integration-platform",
+			"linkLabel": "Integration Platform — em desenvolvimento",
+			"description": "Um backend configurável para conectar sistemas de terceiros e executar fluxos de trabalho."
+		}
+	},
+	"projects": {
+		"title": "Projetos",
+		"intro": "Uma seleção de trabalhos, desde os primeiros projetos freelance até experimentos de engenharia de software em andamento.",
+		"items": [
+			{
+				"id": "integration-platform",
+				"number": "01",
+				"title": "Integration Platform",
+				"context": "Projeto pessoal · Em desenvolvimento",
+				"description": "Orquestração configurável de fluxos de trabalho, execução assíncrona e integração de sistemas de terceiros.",
+				"technologies": [
+					"NestJS",
+					"TypeScript",
+					"PostgreSQL",
+					"Redis"
+				],
+				"links": [
+					{
+						"id": "source-code",
+						"label": "Código-fonte"
+					}
+				]
+			},
+			{
+				"id": "gestaoclick-integration",
+				"number": "02",
+				"title": "Integração GestãoClick",
+				"context": "Freelance · 2023 · Projeto anterior",
+				"description": "Sincronização automatizada de dados de ERP com Google Sheets e MongoDB.",
+				"technologies": [
+					"Node.js",
+					"MongoDB",
+					"APIs REST"
+				],
+				"links": [
+					{
+						"id": "source-code",
+						"label": "Código-fonte"
+					}
+				]
+			},
+			{
+				"id": "furniro",
+				"number": "03",
+				"title": "Furniro",
+				"context": "Compass UOL · Projeto frontend",
+				"description": "Loja virtual de móveis com catálogo de produtos, carrinho e finalização de compra protegida por autenticação.",
+				"technologies": [
+					"React",
+					"TypeScript",
+					"Redux"
+				],
+				"links": [
+					{
+						"id": "live-demo",
+						"label": "Demonstração online"
+					},
+					{
+						"id": "source-code",
+						"label": "Código-fonte"
+					}
+				]
+			},
+			{
+				"id": "project-manager",
+				"number": "04",
+				"title": "Project Manager",
+				"context": "Compass UOL · Projeto em grupo",
+				"description": "Interface de gerenciamento de projetos com autenticação, Kanban e grade responsiva.",
+				"technologies": [
+					"React",
+					"TypeScript",
+					"Tailwind CSS"
+				],
+				"links": [
+					{
+						"id": "source-code",
+						"label": "Código-fonte"
+					}
+				]
+			}
+		]
+	},
+	"experience": {
+		"title": "Experiência",
+		"intro": "Experiência profissional em integração de sistemas e desenvolvimento backend e frontend.",
+		"items": [
+			{
+				"id": "mv",
+				"role": "Desenvolvedor de Integração",
+				"company": "MV",
+				"period": "Out 2025 — Mai 2026",
+				"description": "Integrações de ERP hospitalar, emissão de notas fiscais eletrônicas, Oracle PL/SQL e suporte técnico a integrações em produção."
+			},
+			{
+				"id": "radium",
+				"role": "Desenvolvedor Full Stack II",
+				"company": "Radium Tecnologia",
+				"period": "Jun 2025 — Set 2025",
+				"description": "Software de segurança pública, utilizando NestJS, Vue e PostgreSQL em aplicações envolvendo evidências digitais e comunicação em tempo real."
+			},
+			{
+				"id": "compass-uol",
+				"role": "Desenvolvedor Frontend",
+				"company": "Compass UOL",
+				"period": "Nov 2024 — Abr 2025",
+				"description": "Programa de bolsas de estudo com foco em React, TypeScript, interfaces reutilizáveis e desenvolvimento colaborativo."
+			},
+			{
+				"id": "freelance",
+				"role": "Desenvolvedor Freelance",
+				"company": null,
+				"period": "2023",
+				"description": "Sincronização de dados de ERP com Google Sheets e desenvolvimento de um site comercial."
+			}
+		]
+	},
+	"skills": {
+		"title": "Habilidades",
+		"intro": "Ferramentas e tecnologias com as quais já trabalhei, organizadas por área de engenharia.",
+		"categories": [
+			{
+				"id": "backend",
+				"title": "Backend e linguagens",
+				"technologies": [
+					"TypeScript",
+					"JavaScript",
+					"Node.js",
+					"NestJS",
+					"Express",
+					"Java"
+				]
+			},
+			{
+				"id": "data",
+				"title": "Dados e persistência",
+				"technologies": [
+					"PostgreSQL",
+					"Oracle SQL e PL/SQL",
+					"MongoDB",
+					"TypeORM"
+				]
+			},
+			{
+				"id": "integration",
+				"title": "Integração de sistemas",
+				"technologies": [
+					"APIs REST",
+					"SOAP",
+					"XML",
+					"XSLT",
+					"Redis",
+					"BullMQ"
+				]
+			},
+			{
+				"id": "frontend",
+				"title": "Frontend",
+				"technologies": [
+					"React",
+					"Vue",
+					"HTML",
+					"CSS",
+					"Tailwind CSS",
+					"Redux",
+					"Pinia"
+				]
+			},
+			{
+				"id": "tools",
+				"title": "Ferramentas e infraestrutura",
+				"technologies": [
+					"Git",
+					"GitHub",
+					"Linux",
+					"AWS",
+					"Tomcat"
+				]
+			}
+		]
+	},
+	"contact": {
+		"title": "Contato",
+		"intro": "Estou aberto a conversar sobre desenvolvimento de software, integração de sistemas e oportunidades profissionais.",
+		"links": [
+			{
+				"id": "email",
+				"title": "E-mail",
+				"label": "mateus.mattoss@outlook.com",
+				"href": "mailto:mateus.mattoss@outlook.com"
+			},
+			{
+				"id": "github",
+				"title": "GitHub",
+				"label": "github.com/MMattoss",
+				"href": "https://github.com/MMattoss"
+			},
+			{
+				"id": "linkedin",
+				"title": "LinkedIn",
+				"label": "linkedin.com/in/mateusmattosbarreto",
+				"href": "https://linkedin.com/in/mateusmattosbarreto"
+			}
+		],
+		"resume": {
+			"title": "Currículo",
+			"description": "Um resumo da minha experiência profissional e dos meus conhecimentos técnicos."
+		}
+	}
+}

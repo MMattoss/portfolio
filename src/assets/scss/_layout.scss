@@ -1,0 +1,15 @@
+@use "./variables" as *;
+
+body {
+  background-color: $color-background;
+  min-height: 98vh;
+  min-width: 99vw;
+  position: relative;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  padding: 8rem;
+}
+
+section {
+  max-width: 100rem;
+}
