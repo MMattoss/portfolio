@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Analytics } from '@vercel/analytics/vue';
 import { nextTick, onMounted, onUnmounted, ref, watch } from 'vue';
 import Navbar from './components/Navbar.vue';
 import About from './components/sections/About.vue';
@@ -90,6 +91,7 @@ onUnmounted(() => {
 </script>
 
 <template>
+	<Analytics />
 	<Navbar :menu-open="isMenuOpen" @toggle-menu="isMenuOpen = !isMenuOpen" />
 	<div class="layout">
 		<main class="content" :inert="isMobile && isMenuOpen">
