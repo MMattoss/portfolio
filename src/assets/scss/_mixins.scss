@@ -14,7 +14,7 @@
   @if $breakpoint ==tab-land {
     @media (max-width: 75em) {
       @content;
-    } //600px
+    } //1200px
   }
 
   @if $breakpoint ==big-desktop {

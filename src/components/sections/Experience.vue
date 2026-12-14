@@ -20,7 +20,7 @@ const experience = computed(() => messages.value.experience);
 	</section>
 </template>
 
-<style lang="scss">
+<style lang="scss" scoped>
 @use "../../assets/scss/variables" as *;
 
 .experience {
@@ -42,7 +42,8 @@ const experience = computed(() => messages.value.experience);
 		font-weight: 500;
 	}
 
-	&__context {
+	&__company,
+	&__period {
 		font-family: "IBM Plex Mono", monospace;
 		font-size: 1.3rem;
 	}

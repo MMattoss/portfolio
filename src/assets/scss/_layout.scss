@@ -1,15 +1,31 @@
 @use "./variables" as *;
+@use "./mixins" as *;
 
-body {
-  background-color: $color-background;
-  min-height: 98vh;
-  min-width: 99vw;
-  position: relative;
-  overflow-y: scroll;
-  overflow-x: hidden;
-  padding: 8rem;
+:root {
+	--page-padding: 8rem;
+	--header-height: 10.4rem;
+	--sidebar-width: 26rem;
+	--column-gap: 6rem;
 }
 
-section {
-  max-width: 100rem;
+body {
+	background-color: $color-background;
+	color: $color-text;
+	min-height: 100vh;
+}
+
+@include respond(tab-land) {
+	:root {
+		--page-padding: 4rem;
+		--sidebar-width: 24rem;
+		--column-gap: 4rem;
+		--header-height: 8rem;
+	}
+}
+
+@include respond(tab-port) {
+	:root {
+		--page-padding: 2.4rem;
+		--header-height: 6.8rem;
+	}
 }
