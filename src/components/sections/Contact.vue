@@ -18,10 +18,6 @@ const contact = computed(() => messages.value.contact);
 			</li>
 		</ul>
 
-		<section class="contact__resume">
-			<h3 class="contact__resume-title">{{ contact.resume.title }}</h3>
-			<p class="contact__resume-description">{{ contact.resume.description }}</p>
-		</section>
 	</section>
 </template>
 
@@ -38,8 +34,7 @@ const contact = computed(() => messages.value.contact);
 		padding: 0;
 	}
 
-	&__link-item,
-	&__resume {
+	&__link-item {
 		display: flex;
 		flex-direction: column;
 		gap: 1rem;
@@ -47,8 +42,7 @@ const contact = computed(() => messages.value.contact);
 		border-top: 1px solid rgba($color-text, .25);
 	}
 
-	&__link-title,
-	&__resume-title {
+	&__link-title {
 		font-family: "IBM Plex Mono", monospace;
 		font-size: 2.5rem;
 		font-weight: 500;
@@ -67,8 +61,5 @@ const contact = computed(() => messages.value.contact);
 		}
 	}
 
-	&__resume-description {
-		line-height: 1.6;
-	}
 }
 </style>
