@@ -50,7 +50,8 @@
 				"links": [
 					{
 						"id": "source-code",
-						"label": "Código-fonte"
+						"label": "Código-fonte",
+						"url": "https://github.com/MMattoss/integration-platform"
 					}
 				]
 			},
@@ -68,7 +69,8 @@
 				"links": [
 					{
 						"id": "source-code",
-						"label": "Código-fonte"
+						"label": "Código-fonte",
+						"url": "https://github.com/MMattoss/erp-google-sheets-integration"
 					}
 				]
 			},
@@ -86,11 +88,13 @@
 				"links": [
 					{
 						"id": "live-demo",
-						"label": "Demonstração online"
+						"label": "Demonstração online",
+						"url": "https://furniro-website-gold.vercel.app/"
 					},
 					{
 						"id": "source-code",
-						"label": "Código-fonte"
+						"label": "Código-fonte",
+						"url": "https://github.com/MMattoss/furniro-website"
 					}
 				]
 			},
@@ -108,7 +112,8 @@
 				"links": [
 					{
 						"id": "source-code",
-						"label": "Código-fonte"
+						"label": "Código-fonte",
+						"url": "https://github.com/MVISHNU-BR/TI-REX-Desafio-02"
 					}
 				]
 			}
