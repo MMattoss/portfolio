@@ -28,7 +28,7 @@ const projects = computed(() => messages.value.projects);
 
 			<ul class="projects__links">
 				<li v-for="link in project.links" :key="link.id" class="projects__link-label">
-					<a :href="link.url" target="_blank">
+					<a :href="link.url" target="_blank" rel="noopener noreferrer">
 						{{ link.label }}
 					</a>
 				</li>
@@ -57,7 +57,7 @@ const projects = computed(() => messages.value.projects);
 			align-items: baseline;
 			flex-wrap: wrap;
 			font-family: "IBM Plex Mono", monospace;
-			font-size: 2.5rem;
+			font-size: clamp(2rem, 2vw, 2.5rem);
 			font-weight: 500;
 			gap: 1rem;
 
